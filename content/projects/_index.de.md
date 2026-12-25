@@ -3,6 +3,8 @@ title = "Projekte"
 sort_by = "date"
 paginate_by = 5
 page_template = "project-page.html"
+# The page at this path is already created by the taxonomy "projects"
+render = false
 +++
 
 Der Titel und der Text dieser Seite können durch Ändern der Datei `_index.de.md` im `content/projects`-Verzeichnis angepasst werden. Diese Seite zeigt alle Projekte an, bei denen der zusätzliche Parameter `top_project` auf `true` gesetzt ist.

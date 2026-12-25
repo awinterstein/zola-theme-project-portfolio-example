@@ -4,7 +4,7 @@ command = "zola build"
 
 [build.environment]
 # Set the version name that you want to use and Netlify will automatically use it.
-ZOLA_VERSION = "0.19.2"
+ZOLA_VERSION = "0.23.6"
 
 # The magic for deploying previews of branches.
 # We need to override the base url with whatever url Netlify assigns to our
@@ -23,7 +23,7 @@ Referrer-Policy = "strict-origin-when-cross-origin"
 Strict-Transport-Security = "max-age=31536000; includeSubdomains; preload"
 # https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy
 Permissions-Policy = "autoblay=(), interest-cohort=(), accelerometer=(), ambient-light-sensor=(), battery=(), bluetooth=(), browsing-topics=(), camera=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), fullscreen=(), gamepad=(), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), publickey-credentials-create=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), speaker-selection=(), storage-access=(), sync-xhr=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=()"
-Content-Security-Policy = "default-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; manifest-src 'self'; worker-src 'self'; form-action 'self'; connect-src 'self'; script-src 'self' 'sha256-Z1QPrttTkumx6fkGEpBB1qE4Z4ymOTrTDnRV8u3y48U='; img-src 'self'; frame-src 'none'; media-src 'self'; font-src 'self'; style-src 'self';"
+Content-Security-Policy = "default-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; manifest-src 'self'; worker-src 'self'; form-action 'self'; connect-src 'self'; script-src 'self' 'sha256-lJExRKb4JdAd726amkw+ACfEkHLQt491y5r/06YLnDM='; img-src 'self'; frame-src 'none'; media-src 'self'; font-src 'self'; style-src 'self';"
 [[headers]]
 for = "*.js" #javascript
 [headers.values]

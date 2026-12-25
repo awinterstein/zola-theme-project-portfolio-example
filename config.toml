@@ -21,9 +21,17 @@ taxonomies = [
 [search]
 index_format = "elasticlunr_json"
 
+[markdown.highlighting]
+# Needed for the code blocks to use the colors of the selected color scheme
+style = "class"
+theme = "project-portfolio"
+extra_themes = ["themes/project-portfolio/syntax-theme.json"]
+
 [languages.de]
 title = "Projekt-Portfolio"
 build_search_index = true
+# The search settings are not inherited from the default language
+search = { index_format = "elasticlunr_json" }
 taxonomies = [
     { name = "projects", paginate_by = 5, feed = true },
     { name = "skills", paginate_by = 5, feed = true },
@@ -33,6 +41,8 @@ taxonomies = [
 [languages.hu]
 title = "Projektportfólió"
 build_search_index = true
+# The search settings are not inherited from the default language
+search = { index_format = "elasticlunr_json" }
 taxonomies = [
     { name = "projects", paginate_by = 5, feed = true },
     { name = "skills", paginate_by = 5, feed = true },
