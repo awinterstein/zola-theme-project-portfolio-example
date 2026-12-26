@@ -52,6 +52,9 @@ taxonomies = [
 [extra]
 enable_theme_switching = true
 
+# Skills with at least this number of projects are shown as main skills
+main_skills_threshold = 2
+
 [extra.navbar]
 links = [
     { url = "projects", i18n_key = "projects" },
